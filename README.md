@@ -11,11 +11,22 @@ This repository contains programming examples and reusable systems developed for
 ### CooldownService
 A reusable cooldown management module.
 
+
 **Features:**
 - Player-specific cooldown tracking.
 - Custom cooldown durations.
 - Remaining cooldown time checks.
 - Individual player cooldown cleanup.
+
+### InteractionHandler
+
+A reusable module for managing ProximityPrompt interactions.
+
+**Features:**
+- Register interaction prompts with custom callbacks.
+- Prevent duplicate registrations.
+- Handle callback errors safely.
+- Unregister individual prompts or all registered prompts.
 
 ## Technologies
 
