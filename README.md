@@ -1,63 +1,63 @@
-# Roblox-Development
-A collection of my Roblox Lua scripts, gameplay systems, and development projects. Every Lua module can be reused for developing games on Roblox.
+# Roblox Development
 
+A collection of reusable Luau modules and practical examples for Roblox developers.
 
 ## About
 
-This repository contains programming examples and reusable systems developed for Roblox experiences. The goal is to create modular, readable, and maintainable code that can be adapted to different game projects.
+This repository contains independent scripts and utilities designed to help Roblox developers build and organize their experiences. The focus is on modular code, readability, and reusability.
 
 ## Modules
 
-### CooldownService
+### 1. CooldownService
 A reusable cooldown management module.
 
-
-**Features:**
 - Player-specific cooldown tracking.
-- Custom cooldown durations.
-- Remaining cooldown time checks.
-- Individual player cooldown cleanup.
+- Customizable cooldown durations.
+- Remaining cooldown checks.
+- Player cooldown cleanup.
 
-### InteractionHandler
+### 2. InteractionHandler
+A module for managing ProximityPrompt interactions.
 
-A reusable module for managing ProximityPrompt interactions.
-
-**Features:**
-- Register interaction prompts with custom callbacks.
+- Register prompts with custom callbacks.
 - Prevent duplicate registrations.
-- Handle callback errors safely.
-- Unregister individual prompts or all registered prompts.
+- Handle callback errors.
+- Unregister individual or all prompts.
 
-### PlayerDataUtils
+### 3. PlayerDataUtils
+A collection of utilities for managing player data tables.
 
-A collection of utility functions for managing player data tables.
-
-**Features:**
 - Create independent copies of default data.
-- Merge missing default values into existing player data.
-- Reset player data to its default structure.
+- Merge missing default values.
+- Reset data to its default structure.
 - Support nested tables.
 
-## Project Structure
+## Examples
 
-- `CooldownService.lua` — Player-specific cooldown management.
-- `InteractionHandler.lua` — ProximityPrompt interaction management.
-- `PlayerDataUtils.lua` — Player data table utilities.
+The `Examples` folder contains demonstrations of how to use each module:
 
-## Important Notes
+- `CooldownExample.server.lua`
+- `InteractionExample.server.lua`
+- `PlayerDataExample.server.lua`
 
-These modules are independent utilities and are not a complete game framework. They should be tested and adapted before being used in live experiences.
+## Requirements
 
-## Technologies
-
-- Luau
 - Roblox Studio
-- Roblox API
+- Basic knowledge of Luau
+- Familiarity with Roblox ModuleScripts
 
-## Usage
+## Installation
 
-Scripts are provided as learning and development resources. Each module should be reviewed and tested in Roblox Studio before being integrated into a project.
+1. Download or copy the desired module.
+2. Create a ModuleScript in Roblox Studio.
+3. Paste the module's code into it.
+4. Place it in the appropriate location.
+5. Follow the corresponding example to use it.
+
+## Notes
+
+These modules are independent development utilities, not a complete game framework. Review and test them before integrating them into your experiences.
 
 ## License
 
-See the repository's license information before reusing or distributing any code.
+Refer to the repository's license information before reusing or distributing the code.
