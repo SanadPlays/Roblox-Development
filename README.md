@@ -28,6 +28,26 @@ A reusable module for managing ProximityPrompt interactions.
 - Handle callback errors safely.
 - Unregister individual prompts or all registered prompts.
 
+### PlayerDataUtils
+
+A collection of utility functions for managing player data tables.
+
+**Features:**
+- Create independent copies of default data.
+- Merge missing default values into existing player data.
+- Reset player data to its default structure.
+- Support nested tables.
+
+## Project Structure
+
+- `CooldownService.lua` — Player-specific cooldown management.
+- `InteractionHandler.lua` — ProximityPrompt interaction management.
+- `PlayerDataUtils.lua` — Player data table utilities.
+
+## Important Notes
+
+These modules are independent utilities and are not a complete game framework. They should be tested and adapted before being used in live experiences.
+
 ## Technologies
 
 - Luau
